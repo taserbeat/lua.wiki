@@ -385,20 +385,20 @@ TODO: 子供の表へのリンクを張る
 | 424 | 森の聖域から迷いの森 / Lost Wood from Sacred Forest Meadow |
 | 425 | 森の聖域から迷いの森 / Lost Wood from Sacred Forest Meadow |
 | 426 | 森の聖域から迷いの森 / Lost Wood from Sacred Forest Meadow |
-| 427 | 迷いの森(怪しいキノコのタイマー切れ?) / Lost Wood(Odd Mushroom's Timer?) |
-| 428 | 迷いの森(怪しいキノコのタイマー切れ?) / Lost Wood(Odd Mushroom's Timer?) |
-| 429 | 迷いの森(怪しいキノコのタイマー切れ?) / Lost Wood(Odd Mushroom's Timer?) |
-| 430 | 迷いの森(怪しいキノコのタイマー切れ?) / Lost Wood(Odd Mushroom's Timer?) |
-| 431 | コキリの森から迷いの森 / Lost Wood from Kokiri Forest |
-| 432 | コキリの森から迷いの森 / Lost Wood from Kokiri Forest |
-| 433 | コキリの森から迷いの森 / Lost Wood from Kokiri Forest |
-| 434 | コキリの森から迷いの森 / Lost Wood from Kokiri Forest |
+| 427-430 | 迷いの森(怪しいキノコのタイマー切れ?) / Lost Wood(Odd Mushroom's Timer?) |
+| 431-434 | コキリの森から迷いの森 / Lost Wood from Kokiri Forest |
+| 435-438 | ガノン城脱出途中 / Ganon's castle escaping |
+| 439-442 | ゴロンシティからデスマウンテン登山道 / Death Mountain Trail from Goron City |
+| 443-446 | デスマウンテン火口からデスマウンテン頂上 / Death Mountain Top from Death Mountain Crater |
+| 447-450 | デスマウンテン火口からゴロンシティ / Goron City from Death Mountain Crater |
+| 451-454 | みずうみ研究所(目玉クスリのタイマー切れ?) / Lakeside Laboratory(Eyedrops Timer?) |
+| 455-458 | ガノンドルフを倒した後のムービー / Cutscene after beat Ganondorf |
 | --- | --- |
 | --- | --- |
 | --- | --- |
 | --- | --- |
 | --- | --- |
-| --- | --- |
+| 820 | ガノンドルフを倒した後のムービー / Cutscene after beat Ganondorf |
 | --- | --- |
 
 # 参考 / Reference
