@@ -308,6 +308,93 @@ TODO: 子供の表へのリンクを張る
 | 334 | デスマウンテン登山道からゴロンシティ / Goron City from Death Mountain Trail |
 | 335 | デスマウンテン登山道からゴロンシティ / Goron City from Death Mountain Trail |
 | 336 | デスマウンテン登山道からゴロンシティ / Goron City from Death Mountain Trail |
+| 337~340 | カエルのタイマー切れでキングゾーラ前? / King Zora from Frog Timer? |
+| 341 | ハイラル平原からロンロン牧場 / Lon Lon Ranch from Hyrule Field |
+| 342 | ハイラル平原からロンロン牧場 / Lon Lon Ranch from Hyrule Field |
+| 343 | ハイラル平原からロンロン牧場(初回ムービーあり) / Lon Lon Ranch from Hyrule Field(with first cutscene) |
+| 344~354 | ハイラル平原からロンロン牧場 / Lon Lon Ranch from Hyrule Field |
+| 355 | 炎の神殿入り口 / Entry of Fire Temple |
+| 356 | 炎の神殿入り口 / Entry of Fire Temple |
+| 357 | 炎の神殿入り口 / Entry of Fire Temple |
+| 358 | 炎の神殿入り口 / Entry of Fire Temple |
+| 359 | 森の神殿入り口 / Entry of Forest Temple |
+| 360 | 森の神殿入り口 / Entry of Forest Temple |
+| 361 | 森の神殿入り口 / Entry of Forest Temple |
+| 362 | 森の神殿入り口 / Entry of Forest Temple |
+| 363 | 城下町の的あて屋 / Shooting gallery in castle town |
+| 364 | 城下町の的あて屋 / Shooting gallery in castle town |
+| 365 | 城下町の的あて屋 / Shooting gallery in castle town |
+| 366 | 城下町の的あて屋 / Shooting gallery in castle town |
+| 367 | 城下町から時の神殿前(子供時代の朝) / Front of Temple of Time from castle town(morning in childhood) |
+| 368 | 城下町から時の神殿前(子供時代の夜) / Front of Temple of Time from castle town(night in childhood) |
+| 369 | 城下町から時の神殿前(大人時代の朝) / Front of Temple of Time from castle town(morning in adult) |
+| 370 | 城下町から時の神殿前(大人時代の夜) / Front of Temple of Time from castle town(night in adult) |
+| 371 | ヴァルバジア部屋からダルニアがいる位置へ / Darunia's position from Valvagia room |
+| 372 | ヴァルバジア部屋からダルニアがいる位置へ / Darunia's position from Valvagia room |
+| 373 | ヴァルバジア部屋からダルニアがいる位置へ / Darunia's position from Valvagia room |
+| 374 | ヴァルバジア部屋からダルニアがいる位置へ / Darunia's position from Valvagia room |
+| 375 | ガノン城脱出途中 / Ganon's castle escaping |
+| 376 | ガノン城脱出途中 / Ganon's castle escaping |
+| 377 | ガノン城脱出途中 / Ganon's castle escaping |
+| 378 | ガノン城脱出途中 / Ganon's castle escaping |
+| 379 | カカリコ村からハイラル平原 / Hyrule Field from kakariko |
+| 380 | カカリコ村からハイラル平原 / Hyrule Field from kakariko |
+| 381 | カカリコ村からハイラル平原 / Hyrule Field from kakariko |
+| 382 | カカリコ村からハイラル平原 / Hyrule Field from kakariko |
+| 383 | ゾーラ川からハイラル平原 / Hyrule Field from Zora river |
+| 384 | ゾーラ川からハイラル平原 / Hyrule Field from Zora river |
+| 385 | ゾーラ川からハイラル平原 / Hyrule Field from Zora river |
+| 386 | ゾーラ川からハイラル平原 / Hyrule Field from Zora river |
+| 387 | コキリの森からハイラル平原 / Hyrule Field from Kokiri Forest |
+| 388 | コキリの森からハイラル平原 / Hyrule Field from Kokiri Forest |
+| 389 | コキリの森からハイラル平原 / Hyrule Field from Kokiri Forest |
+| 390 | コキリの森からハイラル平原 / Hyrule Field from Kokiri Forest |
+| 391 | ハイリア湖畔からハイラル平原 / Hyrule Field from Lake Hylia |
+| 392 | ハイリア湖畔からハイラル平原 / Hyrule Field from Lake Hylia |
+| 393 | ハイリア湖畔からハイラル平原 / Hyrule Field from Lake Hylia |
+| 394 | ハイリア湖畔からハイラル平原 / Hyrule Field from Lake Hylia |
+| 395 | ゲルドの砦からハイラル平原 / Hyrule Filed from Gerudo Valley |
+| 396 | ゲルドの砦からハイラル平原 / Hyrule Filed from Gerudo Valley |
+| 397 | ゲルドの砦からハイラル平原 / Hyrule Filed from Gerudo Valley |
+| 398 | ゲルドの砦からハイラル平原 / Hyrule Filed from Gerudo Valley |
+| 399 | デスマウンテン登山道からカカリコ村 / Kakariko from Death Mountain Trail |
+| 400 | デスマウンテン登山道からカカリコ村 / Kakariko from Death Mountain Trail |
+| 401 | デスマウンテン登山道からカカリコ村 / Kakariko from Death Mountain Trail |
+| 402 | デスマウンテン登山道からカカリコ村 / Kakariko from Death Mountain Trail |
+| 403 | 墓地からカカリコ村 / Kakariko from Graveyard |
+| 404 | 墓地からカカリコ村 / Kakariko from Graveyard |
+| 405 | 墓地からカカリコ村 / Kakariko from Graveyard |
+| 406 | 墓地からカカリコ村 / Kakariko from Graveyard |
+| 407 | ゾーラの里からゾーラ川(高いところから落ちる) / Zora river from Zora's Domain(falling from higher) |
+| 408 | ゾーラの里からゾーラ川(高いところから落ちる) / Zora river from Zora's Domain(falling from higher) |
+| 409 | ゾーラの里からゾーラ川(高いところから落ちる) / Zora river from Zora's Domain(falling from higher) |
+| 410 | ゾーラの里からゾーラ川(高いところから落ちる) / Zora river from Zora's Domain(falling from higher) |
+| 411 | ゾーラの里からゾーラ川 / Zora river from Zora's Domain |
+| 412 | ゾーラの里からゾーラ川 / Zora river from Zora's Domain |
+| 413 | ゾーラの里からゾーラ川 / Zora river from Zora's Domain |
+| 414 | ゾーラの里からゾーラ川 / Zora river from Zora's Domain |
+| 415 | ゾーラの泉からゾーラの里 / Zora's Domain from Zora's Fountain |
+| 416 | ゾーラの泉からゾーラの里 / Zora's Domain from Zora's Fountain |
+| 417 | ゾーラの泉からゾーラの里 / Zora's Domain from Zora's Fountain |
+| 418 | ゾーラの泉からゾーラの里 / Zora's Domain from Zora's Fountain |
+| 419 | ゲルドの谷(ゲルド族から見つかった?) / Gerudo Valley(Discovered by Gerudo?) |
+| 420 | ゲルドの谷(ゲルド族から見つかった?) / Gerudo Valley(Discovered by Gerudo?) |
+| 421 | ゲルドの谷(ゲルド族から見つかった?) / Gerudo Valley(Discovered by Gerudo?) |
+| 422 | ゲルドの谷(ゲルド族から見つかった?) / Gerudo Valley(Discovered by Gerudo?) |
+| 423 | 森の聖域から迷いの森 / Lost Wood from Sacred Forest Meadow |
+| 424 | 森の聖域から迷いの森 / Lost Wood from Sacred Forest Meadow |
+| 425 | 森の聖域から迷いの森 / Lost Wood from Sacred Forest Meadow |
+| 426 | 森の聖域から迷いの森 / Lost Wood from Sacred Forest Meadow |
+| 427 | 迷いの森(怪しいキノコのタイマー切れ?) / Lost Wood(Odd Mushroom's Timer?) |
+| 428 | 迷いの森(怪しいキノコのタイマー切れ?) / Lost Wood(Odd Mushroom's Timer?) |
+| 429 | 迷いの森(怪しいキノコのタイマー切れ?) / Lost Wood(Odd Mushroom's Timer?) |
+| 430 | 迷いの森(怪しいキノコのタイマー切れ?) / Lost Wood(Odd Mushroom's Timer?) |
+| 431 | コキリの森から迷いの森 / Lost Wood from Kokiri Forest |
+| 432 | コキリの森から迷いの森 / Lost Wood from Kokiri Forest |
+| 433 | コキリの森から迷いの森 / Lost Wood from Kokiri Forest |
+| 434 | コキリの森から迷いの森 / Lost Wood from Kokiri Forest |
+| --- | --- |
+| --- | --- |
 | --- | --- |
 | --- | --- |
 | --- | --- |
