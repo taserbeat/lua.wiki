@@ -16,7 +16,7 @@ ExitIDによって決まる次のマップはリンクが大人か子供かで�
 The next map, determined by the Exit ID, will change depending on whether the link is adult or child.  
 The following are the results of trying Exit ID for adults and children respectively.
 
-[大人/Adult](https://github.com/taserbeat/lua/wiki/ExitID/_edit#%E5%A4%A7%E4%BA%BAadult)  
+[大人/Adult](https://github.com/taserbeat/lua/wiki/ExitID#%E5%A4%A7%E4%BA%BAadult)  
 TODO: 子供の表へのリンクを張る
 
 ## 大人/Adult
