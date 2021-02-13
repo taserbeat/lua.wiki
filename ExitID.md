@@ -141,6 +141,174 @@ TODO: 子供の表へのリンクを張る
 | 139 | ナボールナック部屋(誰もいない) / Nabooru knuckle room(Nobody in this room) |
 | 140 | ナボールナック部屋(誰もいない) / Nabooru knuckle room(Nobody in this room) |
 | 141 | ナボールナック部屋のムービー / Nabooru knuckle room's movie |
+| 142 | ナボールナック部屋(誰もいない) / Nabooru knuckle room(Nobody in this room) |
+| 143 | ナボールナック部屋(誰もいない) / Nabooru knuckle room(Nobody in this room) |
+| 144 | ナボールナック部屋(誰もいない) / Nabooru knuckle room(Nobody in this room) |
+| 145 | ナボールナック部屋(誰もいない) / Nabooru knuckle room(Nobody in this room) |
+| 146~149 | ロード不可。 / Could not load |
+| 150 | 井戸の底入り口 / Entry of Bottom of the well |
+| 151 | 井戸の底入り口 / Entry of Bottom of the well |
+| 152 | 井戸の底入り口 / Entry of Bottom of the well |
+| 153 | 井戸の底入り口 / Entry of Bottom of the well |
+| 154 | 双子の家 / Twin's house |
+| 155 | 双子の家 / Twin's house |
+| 156 | 双子の家 / Twin's house |
+| 157 | 双子の家 / Twin's house |
+| 158~170 | トライフォースのムービー?(操作不能) / Golden Goddesses movie?(could not move) |
+| 171 | 城下町北西から入った路地裏(子供時代の朝) / Back alley from north-east of castle town(morning in childhood) |
+| 172 | 城下町北西から入った路地裏(子供時代の夜) / Back alley from north-east of castle town(night in childhood) |
+| 173 | 城下町北西から入った路地裏(大人時代の朝) / Back alley from north-east of castle town(morning in adult) |
+| 174 | 城下町北西から入った路地裏(大人時代の夜) / Back alley from north-east of castle town(night in adult) |
+| 175 | 門側から入った城下町(子供時代の朝) / castle town from gate side(morning in childhood) |
+| 176 | 門側から入った城下町(子供時代の夜) / castle town from gate side(night in childhood) |
+| 177 | 門側から入った城下町(大人時代の朝) / castle town from gate side(morning in adult) |
+| 178 | 門側から入った城下町(大人時代の夜) / castle town from gate side(night in adult) |
+| 179 | 門側から入った城下町(子供時代の朝) / castle town from gate side(morning in childhood) |
+| 180 | ロード不可。 / Could not load |
+| 181 | カカリコ村のなンでもや / Bazaar in Kakariko |
+| 182 | カカリコ村のなンでもや / Bazaar in Kakariko |
+| 183 | カカリコ村のなンでもや / Bazaar in Kakariko |
+| 184 | カカリコ村のなンでもや / Bazaar in Kakariko |
+| 185 | リンクの家 / Link's house |
+| 186 | リンクの家 / Link's house |
+| 187 | リンクの家 / Link's house |
+| 188 | リンクの家 / Link's house |
+| 189 | リンクの家 / Link's house |
+| 190 | リンクの家(真っ暗で外に出れない) / Link's house(Blackout screen and could not out) |
+| 191 | コキリのおみせ / Kokiri Shop |
+| 192 | コキリのおみせ / Kokiri Shop |
+| 193 | コキリのおみせ / Kokiri Shop |
+| 194 | コキリのおみせ / Kokiri Shop |
+| 195 | ドドンゴの洞窟(ボス部屋から出たところ) / Dodongo's Cavern from boss room |
+| 196 | ドドンゴの洞窟(ボス部屋から出たところ) / Dodongo's Cavern from boss room |
+| 197 | ドドンゴの洞窟(ボス部屋から出たところ) / Dodongo's Cavern from boss room |
+| 198 | ドドンゴの洞窟(ボス部屋から出たところ) / Dodongo's Cavern from boss room |
+| 199 | ものしり兄弟のおうち / House of the Know-it-All Brothers |
+| 200 | ものしり兄弟のおうち / House of the Know-it-All Brothers |
+| 201 | ものしり兄弟のおうち / House of the Know-it-All Brothers |
+| 202 | ものしり兄弟のおうち / House of the Know-it-All Brothers |
+| 203~216 | 城下町から出たハイラル平原(子守唄取得後のムービー?) / Hyrule Field from castle(after Lullaby Cutscne?) |
+| 217 | ハイラル平原から入ったカカリコ村 / Kakariko from Hyrule Field |
+| 218 | ハイラル平原から入ったカカリコ村 / Kakariko from Hyrule Field |
+| 219 | ハイラル平原から入ったカカリコ村 / Kakariko from Hyrule Field |
+| 220 | ハイラル平原から入ったカカリコ村 / Kakariko from Hyrule Field |
+| 221 | ハイラル平原から入ったカカリコ村(エフェクトあり) / Kakariko from Hyrule Field(Effective) |
+| 222 | ハイラル平原から入ったカカリコ村(エフェクトあり) / Kakariko from Hyrule Field(Effective) |
+| 223 | ハイラル平原から入ったカカリコ村(エフェクトあり) / Kakariko from Hyrule Field(Effective) |
+| 224 | ハイラル平原から入ったカカリコ村(エフェクトあり) / Kakariko from Hyrule Field(Effective) |
+| 225 | ハイラル平原から入ったカカリコ村 / Kakariko from Hyrule Field |
+| 226 | カカリコ村から墓地 / Graveyard from Kakariko |
+| 227 | カカリコ村から墓地 / Graveyard from Kakariko |
+| 228 | カカリコ村から墓地 / Graveyard from Kakariko |
+| 229 | カカリコ村から墓地 / Graveyard from Kakariko |
+| 230 | カカリコ村から墓地 / Graveyard from Kakariko |
+| 231 | カカリコ村から墓地 / Graveyard from Kakariko |
+| 232 | ハイラル平原からゾーラ川 / Zora's river from Hyrule Field |
+| 233 | ハイラル平原からゾーラ川 / Zora's river from Hyrule Field |
+| 234 | ハイラル平原からゾーラ川 / Zora's river from Hyrule Field |
+| 235 | ハイラル平原からゾーラ川 / Zora's river from Hyrule Field |
+| 236 | リンクの家からコキリの森 / Kokiri Forest from Link's house |
+| 237 | リンクの家からコキリの森 / Kokiri Forest from Link's house |
+| 238 | リンクの家からコキリの森 / Kokiri Forest from Link's house |
+| 239 | リンクの家からコキリの森 / Kokiri Forest from Link's house |
+| 240 | リンクの家からコキリの森 / Kokiri Forest from Link's house |
+| 241 | リンクの家からコキリの森 / Kokiri Forest from Link's house |
+| 242 | リンクの家からコキリの森 / Kokiri Forest from Link's house |
+| 243 | リンクの家からコキリの森(画面真っ白) / Kokiri Forest from Link's house((White screen) |
+| 244 | リンクの家からコキリの森 / Kokiri Forest from Link's house |
+| 245 | リンクの家からコキリの森 / Kokiri Forest from Link's house |
+| 246 | リンクの家からコキリの森 / Kokiri Forest from Link's house |
+| 247 | リンクの家からコキリの森 / Kokiri Forest from Link's house |
+| 248 | リンクの家からコキリの森 / Kokiri Forest from Link's house |
+| 249 | リンクの家からコキリの森 / Kokiri Forest from Link's house |
+| 250 | コキリの森から森の聖域 / Sacred Forest Meadow from Kokiri Forest |
+| 251 | コキリの森から森の聖域 / Sacred Forest Meadow from Kokiri Forest |
+| 252 | コキリの森から森の聖域 / Sacred Forest Meadow from Kokiri Forest |
+| 253 | コキリの森から森の聖域 / Sacred Forest Meadow from Kokiri Forest |
+| 254 | コキリの森から森の聖域 / Sacred Forest Meadow from Kokiri Forest |
+| 255 | コキリの森から森の聖域 / Sacred Forest Meadow from Kokiri Forest |
+| 256 | ハイラル平原からハイリア湖畔 / Lake Hylia from Hyrule Field |
+| 257 | ハイラル平原からハイリア湖畔 / Lake Hylia from Hyrule Field |
+| 258 | ハイラル平原からハイリア湖畔(ムービーあり) / Lake Hylia from Hyrule Field(with first cutscene) |
+| 259 | ハイラル平原からハイリア湖畔 / Lake Hylia from Hyrule Field |
+| 260 | ハイラル平原からハイリア湖畔 / Lake Hylia from Hyrule Field |
+| 261 | ハイラル平原からハイリア湖畔 / Lake Hylia from Hyrule Field |
+| 262 | ゾーラ川からゾーラの里 / Zora's domain from Zora's river |
+| 263 | ゾーラ川からゾーラの里 / Zora's domain from Zora's river |
+| 264 | ゾーラ川からゾーラの里(ムービーあり) / Zora's domain from Zora's river(with forst cutscene) |
+| 265 | ゾーラ川からゾーラの里 / Zora's domain from Zora's river |
+| 266 | ゾーラ川からゾーラの里 / Zora's domain from Zora's river |
+| 267 | ゾーラ川からゾーラの里 / Zora's domain from Zora's river |
+| 268 | ジャブクリア後のゾーラの泉 / Zora's Fountain after beating Jabu |
+| 269 | ジャブクリア後のゾーラの泉 / Zora's Fountain after beating Jabu |
+| 270 | ジャブクリア後のゾーラの泉 / Zora's Fountain after beating Jabu |
+| 271 | ジャブクリア後のゾーラの泉 / Zora's Fountain after beating Jabu |
+| 272 | ジャブクリア後のゾーラの泉(画面真っ白) / Zora's Fountain after beating Jabu(White Screen) |
+| 273 | ジャブクリア後のゾーラの泉 / Zora's Fountain after beating Jabu |
+| 274 | ジャブクリア後のゾーラの泉 / Zora's Fountain after beating Jabu |
+| 275 | ジャブクリア後のゾーラの泉 / Zora's Fountain after beating Jabu |
+| 276 | ジャブクリア後のゾーラの泉 / Zora's Fountain after beating Jabu |
+| 277 | ハイラル平原からゲルドの谷 / Gerudo Valley from Hyrule Field |
+| 278 | ハイラル平原からゲルドの谷 / Gerudo Valley from Hyrule Field |
+| 279 | ハイラル平原からゲルドの谷(初回ムービーあり) / Gerudo Valley from Hyrule Field(with first cutscene) |
+| 280 | ハイラル平原からゲルドの谷 / Gerudo Valley from Hyrule Field |
+| 281 | ハイラル平原からゲルドの谷 / Gerudo Valley from Hyrule Field |
+| 282 | ハイラル平原からゲルドの谷 / Gerudo Valley from Hyrule Field |
+| 283 | ハイラル平原からゲルドの谷 / Gerudo Valley from Hyrule Field |
+| 284 | コキリの森から迷いの森 / Lost Wood from Kokiri Forest |
+| 285 | コキリの森から迷いの森 / Lost Wood from Kokiri Forest |
+| 286 | コキリの森から迷いの森 / Lost Wood from Kokiri Forest |
+| 287 | コキリの森から迷いの森 / Lost Wood from Kokiri Forest |
+| 288 | コキリの森から迷いの森 / Lost Wood from Kokiri Forest |
+| 289 | 幻影の砂漠から巨大邪神像 / Desert Colossus from Wasteland |
+| 290 | 幻影の砂漠から巨大邪神像 / Desert Colossus from Wasteland |
+| 291 | 幻影の砂漠から巨大邪神像(初回ムービーあり) / Desert Colossus from Wasteland(with first cutscene) |
+| 292 | 幻影の砂漠から巨大邪神像 / Desert Colossus from Wasteland |
+| 293 | 幻影の砂漠から巨大邪神像 / Desert Colossus from Wasteland |
+| 294 | 幻影の砂漠から巨大邪神像 / Desert Colossus from Wasteland |
+| 295 | ゲルドの谷からゲルドの砦 / Gerudo's Fortress from Gerudo Valley |
+| 296 | ゲルドの谷からゲルドの砦 / Gerudo's Fortress from Gerudo Valley |
+| 297 | ゲルドの谷からゲルドの砦(初回ムービーあり) / Gerudo's Fortress from Gerudo Valley(with first cutscene) |
+| 298 | ゲルドの谷からゲルドの砦 / Gerudo's Fortress from Gerudo Valley |
+| 299 | ゲルドの谷からゲルドの砦 / Gerudo's Fortress from Gerudo Valley |
+| 300 | ゲルドの谷からゲルドの砦 / Gerudo's Fortress from Gerudo Valley |
+| 301 | ゲルドの谷からゲルドの砦 / Gerudo's Fortress from Gerudo Valley |
+| 302 | ゲルドの砦から幻影の砂漠 / Wasteland from Gerudo's Fortress |
+| 303 | ゲルドの砦から幻影の砂漠 / Wasteland from Gerudo's Fortress |
+| 304 | ゲルドの砦から幻影の砂漠 / Wasteland from Gerudo's Fortress |
+| 305 | ゲルドの砦から幻影の砂漠 / Wasteland from Gerudo's Fortress |
+| 306 | ガノン城脱出途中 / Ganon's castle escaping |
+| 307 | ガノン城脱出途中 / Ganon's castle escaping |
+| 308 | ガノン城脱出途中 / Ganon's castle escaping |
+| 309 | ガノン城脱出途中 / Ganon's castle escaping |
+| 310 | 城下町からハイラル城 / Hyrule castle from castle town |
+| 311 | 城下町からハイラル城 / Hyrule castle from castle town |
+| 312 | 城下町からガノン城(初回ムービーあり) / Ganon's castle from castle town(with first cutscene) |
+| 313 | 城下町からガノン城 / Ganon's castle from castle town |
+| 314 | 城下町からガノン城 / Ganon's castle from castle town |
+| 315 | カカリコ村からデスマウンテン登山道 / Death Mountain Trail from kakariko |
+| 316 | カカリコ村からデスマウンテン登山道 / Death Mountain Trail from kakariko |
+| 317 | カカリコ村からデスマウンテン登山道(初回ムービーあり) / Death Mountain Trail from kakariko(with first cutscene) |
+| 318 | カカリコ村からデスマウンテン登山道 / Death Mountain Trail from kakariko |
+| 319 | カカリコ村からデスマウンテン登山道 / Death Mountain Trail from kakariko |
+| 320 | カカリコ村からデスマウンテン登山道 / Death Mountain Trail from kakariko |
+| 321 | カカリコ村からデスマウンテン登山道 / Death Mountain Trail from kakariko |
+| 322 | カカリコ村からデスマウンテン登山道 / Death Mountain Trail from kakariko |
+| 323 | カカリコ村からデスマウンテン登山道 / Death Mountain Trail from kakariko |
+| 324 | カカリコ村からデスマウンテン登山道 / Death Mountain Trail from kakariko |
+| 325 | デスマウンテン登山道からデスマウンテン火口 / Death Mountain Crater from Death Mountain Trail |
+| 326 | デスマウンテン登山道からデスマウンテン火口 / Death Mountain Crater from Death Mountain Trail |
+| 327 | デスマウンテン登山道からデスマウンテン火口(初回ムービーあり) / Death Mountain Crater from Death Mountain Trail(with first cutscene) |
+| 328 | デスマウンテン登山道からデスマウンテン火口 / Death Mountain Crater from Death Mountain Trail |
+| 329 | デスマウンテン登山道からデスマウンテン火口 / Death Mountain Crater from Death Mountain Trail |
+| 330 | デスマウンテン登山道からデスマウンテン火口 / Death Mountain Crater from Death Mountain Trail |
+| 331 | デスマウンテン登山道からゴロンシティ / Goron City from Death Mountain Trail |
+| 332 | デスマウンテン登山道からゴロンシティ / Goron City from Death Mountain Trail |
+| 333 | デスマウンテン登山道からゴロンシティ(初回ムービー) / Goron City from Death Mountain Trail(with first cutscene) |
+| 334 | デスマウンテン登山道からゴロンシティ / Goron City from Death Mountain Trail |
+| 335 | デスマウンテン登山道からゴロンシティ / Goron City from Death Mountain Trail |
+| 336 | デスマウンテン登山道からゴロンシティ / Goron City from Death Mountain Trail |
+| --- | --- |
 | --- | --- |
 | --- | --- |
 | --- | --- |
