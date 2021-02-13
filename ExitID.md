@@ -74,7 +74,73 @@ TODO: 子供の表へのリンクを張る
 | 67 | みずうみ研究所 / Lakeside Laboratory |
 | 68 | みずうみ研究所 / Lakeside Laboratory |
 | 69~72 | ロード不可。 / Could not load |
+| 73 | ハイリアの盾がある墓地 / Graveyard having Hylian Shild |
+| 74 | ハイリアの盾がある墓地 / Graveyard having Hylian Shild |
+| 75 | ハイリアの盾がある墓地 / Graveyard having Hylian Shild |
+| 76 | ハイリアの盾がある墓地 / Graveyard having Hylian Shild |
+| 77 | コッコ集めゲーム部屋 / Taron's cocco game room |
+| 78 | コッコ集めゲーム部屋 / Taron's cocco game room |
+| 79 | コッコ集めゲーム部屋 / Taron's cocco game room |
+| 80 | コッコ集めゲーム部屋 / Taron's cocco game room |
+| 81 | 時の神殿 / Templae of Time |
+| 82 | 時の神殿 / Templae of Time |
+| 83 | 時の神殿 / Templae of Time |
+| 84 | 時の神殿 / Templae of Time |
+| 85 | 時の神殿 / Templae of Time |
+| 86 | 時の神殿 / Templae of Time |
+| 87 | 時の神殿 / Templae of Time |
+| 88 | 時の神殿 / Templae of Time |
+| 89 | 時の神殿 / Templae of Time |
+| 90 | 時の神殿 / Templae of Time |
+| 91 | 時の神殿 / Templae of Time |
+| 92 | 時の神殿 / Templae of Time |
+| 93 | 時の神殿 / Templae of Time |
+| 94 | 時の神殿 / Templae of Time |
+| 95 | 時の神殿 / Templae of Time |
+| 96 | 時の神殿 / Templae of Time |
+| 97 | 宝箱屋 / Treasure Box Shop |
+| 98 | 宝箱屋 / Treasure Box Shop |
+| 99 | 宝箱屋 / Treasure Box Shop |
+| 100 | 宝箱屋 / Treasure Box Shop |
+| 101 | 民家から出た路地裏(子供時代の朝) / Back alley from a private house(morning in childhood) |
 | --- | --- |
+| 102 | 民家から出た路地裏(子供時代の夜) / Back alley from a private house(night in childhood) |
+| 103 | 民家から出た路地裏(大人時代の朝) / Back alley from a private house(morning in Adult) |
+| 104 | 民家から出た路地裏(大人時代の夜) / Back alley from a private house(night in Adult) |
+| 105 | 森のメダルのムービー / Forest medallion Cutscene |
+| 106 | 森のメダルのムービー / Forest medallion Cutscene |
+| 107 | 森のメダルのムービー / Forest medallion Cutscene |
+| 108 | 森のメダルのムービー / Forest medallion Cutscene |
+| 109 | 森のメダルのムービー(画面真っ白) / Forest medallion Cutscene(White screen) |
+| 110 | 森のメダルのムービー(画面真っ白) / Forest medallion Cutscene(White screen) |
+| 111 | 森のメダルのムービー / Forest medallion Cutscene |
+| 112 | クスリ屋(わらしべイベント) / Potion Shop(trade event) |
+| 113 | クスリ屋(わらしべイベント) / Potion Shop(trade event) |
+| 114 | クスリ屋(わらしべイベント) / Potion Shop(trade event) |
+| 115 | クスリ屋(わらしべイベント) / Potion Shop(trade event) |
+| 116~119 | ロード不可。 / Could not load |
+| 120 | ゼルダ城の中庭(子供時代の朝) / Zelda's castle courtyard(morning in childhood) |
+| 121 | ゼルダ城の中庭(子供時代の夜) / Zelda's castle courtyard(night in childhood) |
+| 122 | ゼルダ城の中庭(大人時代の朝) / Zelda's castle courtyard(morning in adult) |
+| 123 | ゼルダ城の中庭(大人時代の夜) / Zelda's castle courtyard(night in adult) |
+| 124 | 城下町のルピー壺部屋 / Rupee vase room in castle town |
+| 125 | 城下町のルピー壺部屋 / Rupee vase room in castle town |
+| 126 | 城下町のルピー壺部屋 / Rupee vase room in castle town |
+| 127 | 城下町のルピー壺部屋 / Rupee vase room in castle town |
+| 128 | 魂の神殿の入り口 / Entry of Spirit Temple |
+| 129 | 魂の神殿の入り口 / Entry of Spirit Temple |
+| 130 | 魂の神殿の入り口 / Entry of Spirit Temple |
+| 131 | 魂の神殿の入り口 / Entry of Spirit Temple |
+| 132 | 魂の神殿の入り口 / Entry of Spirit Temple |
+| 133 | 魂の神殿の入り口 / Entry of Spirit Temple |
+| 134 | 氷の洞窟の入り口 / Entry of Ice cave |
+| 135 | 氷の洞窟の入り口 / Entry of Ice cave |
+| 136 | 氷の洞窟の入り口 / Entry of Ice cave |
+| 137 | 氷の洞窟の入り口 / Entry of Ice cave |
+| 138 | 氷の洞窟の入り口 / Entry of Ice cave |
+| 139 | ナボールナック部屋(誰もいない) / Nabooru knuckle room(Nobody in this room) |
+| 140 | ナボールナック部屋(誰もいない) / Nabooru knuckle room(Nobody in this room) |
+| 141 | ナボールナック部屋のムービー / Nabooru knuckle room's movie |
 | --- | --- |
 | --- | --- |
 | --- | --- |
