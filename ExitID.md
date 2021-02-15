@@ -348,34 +348,13 @@ TODO: 子供の表へのリンクを張る
 | 388 | コキリの森からハイラル平原 / Hyrule Field from Kokiri Forest |
 | 389 | コキリの森からハイラル平原 / Hyrule Field from Kokiri Forest |
 | 390 | コキリの森からハイラル平原 / Hyrule Field from Kokiri Forest |
-| 391 | ハイリア湖畔からハイラル平原 / Hyrule Field from Lake Hylia |
-| 392 | ハイリア湖畔からハイラル平原 / Hyrule Field from Lake Hylia |
-| 393 | ハイリア湖畔からハイラル平原 / Hyrule Field from Lake Hylia |
-| 394 | ハイリア湖畔からハイラル平原 / Hyrule Field from Lake Hylia |
-| 395 | ゲルドの砦からハイラル平原 / Hyrule Filed from Gerudo Valley |
-| 396 | ゲルドの砦からハイラル平原 / Hyrule Filed from Gerudo Valley |
-| 397 | ゲルドの砦からハイラル平原 / Hyrule Filed from Gerudo Valley |
-| 398 | ゲルドの砦からハイラル平原 / Hyrule Filed from Gerudo Valley |
-| 399 | デスマウンテン登山道からカカリコ村 / Kakariko from Death Mountain Trail |
-| 400 | デスマウンテン登山道からカカリコ村 / Kakariko from Death Mountain Trail |
-| 401 | デスマウンテン登山道からカカリコ村 / Kakariko from Death Mountain Trail |
-| 402 | デスマウンテン登山道からカカリコ村 / Kakariko from Death Mountain Trail |
-| 403 | 墓地からカカリコ村 / Kakariko from Graveyard |
-| 404 | 墓地からカカリコ村 / Kakariko from Graveyard |
-| 405 | 墓地からカカリコ村 / Kakariko from Graveyard |
-| 406 | 墓地からカカリコ村 / Kakariko from Graveyard |
-| 407 | ゾーラの里からゾーラ川(高いところから落ちる) / Zora river from Zora's Domain(falling from higher) |
-| 408 | ゾーラの里からゾーラ川(高いところから落ちる) / Zora river from Zora's Domain(falling from higher) |
-| 409 | ゾーラの里からゾーラ川(高いところから落ちる) / Zora river from Zora's Domain(falling from higher) |
-| 410 | ゾーラの里からゾーラ川(高いところから落ちる) / Zora river from Zora's Domain(falling from higher) |
-| 411 | ゾーラの里からゾーラ川 / Zora river from Zora's Domain |
-| 412 | ゾーラの里からゾーラ川 / Zora river from Zora's Domain |
-| 413 | ゾーラの里からゾーラ川 / Zora river from Zora's Domain |
-| 414 | ゾーラの里からゾーラ川 / Zora river from Zora's Domain |
-| 415 | ゾーラの泉からゾーラの里 / Zora's Domain from Zora's Fountain |
-| 416 | ゾーラの泉からゾーラの里 / Zora's Domain from Zora's Fountain |
-| 417 | ゾーラの泉からゾーラの里 / Zora's Domain from Zora's Fountain |
-| 418 | ゾーラの泉からゾーラの里 / Zora's Domain from Zora's Fountain |
+| 391~394 | ハイリア湖畔からハイラル平原 / Hyrule Field from Lake Hylia |
+| 395~398 | ゲルドの砦からハイラル平原 / Hyrule Filed from Gerudo Valley |
+| 399~402 | デスマウンテン登山道からカカリコ村 / Kakariko from Death Mountain Trail |
+| 403~406 | 墓地からカカリコ村 / Kakariko from Graveyard |
+| 407~410 | ゾーラの里からゾーラ川(高いところから落ちる) / Zora river from Zora's Domain(falling from higher) |
+| 411~414 | ゾーラの里からゾーラ川 / Zora river from Zora's Domain |
+| 415~418 | ゾーラの泉からゾーラの里 / Zora's Domain from Zora's Fountain |
 | 419 | ゲルドの谷(ゲルド族から見つかった?) / Gerudo Valley(Discovered by Gerudo?) |
 | 420 | ゲルドの谷(ゲルド族から見つかった?) / Gerudo Valley(Discovered by Gerudo?) |
 | 421 | ゲルドの谷(ゲルド族から見つかった?) / Gerudo Valley(Discovered by Gerudo?) |
@@ -392,6 +371,15 @@ TODO: 子供の表へのリンクを張る
 | 447-450 | デスマウンテン火口からゴロンシティ / Goron City from Death Mountain Crater |
 | 451-454 | みずうみ研究所(目玉クスリのタイマー切れ?) / Lakeside Laboratory(Eyedrops Timer?) |
 | 455-458 | ガノンドルフを倒した後のムービー / Cutscene after beat Ganondorf |
+| 459 | 的当て屋から城下町(子供時代の朝) / Castle town from Shooting Gallery(morning in childhood) |
+| 460 | 的当て屋から城下町(子供時代の夜) / Castle town from Shooting Gallery(night in childhood) |
+| 461 | 的当て屋から城下町(大人時代の朝) / Castle town from Shooting Gallery(morning in adult) |
+| 462 | 的当て屋から城下町(大人時代の夜) / Castle town from Shooting Gallery(night in adult) |
+| 463 | しあわせのお面屋から城下町(子供時代の朝) / Castle town from Happy Mask Shop(morning in childhood) |
+| 464 | しあわせのお面屋から城下町(子供時代の夜) / Castle town from Happy Mask Shop(night in childhood) |
+| 465 | しあわせのお面屋から城下町(大人時代の朝) / Castle town from Happy Mask Shop(morning in adult) |
+| 466 | しあわせのお面屋から城下町(大人時代の夜) / Castle town from Happy Mask Shop(night in adult) |
+| --- | --- |
 | --- | --- |
 | --- | --- |
 | --- | --- |
