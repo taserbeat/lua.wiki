@@ -379,13 +379,58 @@ TODO: 子供の表へのリンクを張る
 | 464 | しあわせのお面屋から城下町(子供時代の夜) / Castle town from Happy Mask Shop(night in childhood) |
 | 465 | しあわせのお面屋から城下町(大人時代の朝) / Castle town from Happy Mask Shop(morning in adult) |
 | 466 | しあわせのお面屋から城下町(大人時代の夜) / Castle town from Happy Mask Shop(night in adult) |
-| --- | --- |
-| --- | --- |
+| 467 | 宝箱屋から城下町(子供時代の朝) / Castle town from Treasure Box Shop(morning in childhood) |
+| 468 | 宝箱屋から城下町(子供時代の夜) / Castle town from Treasure Box Shop(night in childhood) |
+| 469 | 宝箱屋から城下町(大人時代の朝) / Castle town from Treasure Box Shop(morning in adult) |
+| 470 | 宝箱屋から城下町(大人時代の夜) / Castle town from Treasure Box Shop(night in adult) |
+| 471~474 | ハイラル平原からゾーラ川(水の中) / Zora river(in water) from Hyrule Field |
+| 475~478 | 迷いの森からゾーラ川 / Zora river from Lost wood |
+| 479~480 | 魂の神殿入り口から巨大邪神像 / Desert Colossus from Spirit Temple Entrance |
+| 481 | 魂の神殿入り口から巨大邪神像(初回ムービーあり) / Desert Colossus from Spirit Temple(first cutscene) |
+| 482 | 魂の神殿入り口から巨大邪神像 / Desert Colossus from Spirit Temple Entrance |
+| 483~486 | 魂の神殿から巨大邪神像の銀のグローブ側 / Desert Colossus Silver Gauntlet side from Spirit Temple|
+| 487~490 | 魂の神殿から巨大邪神像のミラーシールド側 / Desert Colossus Mirror Shied side from Spirit Temple|
+| 491~494 | 魂のレクイエム取得ムービーから巨大邪神像 / Desert Colossus from learning Requiem cutscene |
+| 495-498 | 魂のレクイエムによるワープで巨大邪神像 / Desert Colossus from Requiem warping |
+| 499~502 | 巨大邪神像(銀のグローブ取得のムービー終了後) / Desert Colossus)(after Silver Gauntlet cutscene) |
+| 503~506 | ロンロン牧場からハイラル平原 / Hyrule Field from Lon Lon Raunch |
+| 507~510 | 城下町からハイラル平原 / Hyrule Field from castle town |
+| 511~514 | なンでもやからカカリコ村 / Kakariko from Bazaar |
+| 515~518 | 闇の神殿入り口から墓地 / Graveyard from Shadow Temple Entrance |
+| 519~522 | デクの樹サマの中からデクの樹サマの前 / Front of Deku from inside of Deku |
+| 523~526 | ハイラル平原からコキリの森 / Kokiri forest from Hyrule Field |
+| 527~530 | リンクの家からコキリの森 / Kokiri forest from Link's house |
+| 531~534 | 森の神殿入り口から森の聖域 / Sacred Forest Meadow from Forest Temple Entrance |
+| 535~538 | ゲルドの谷からハイリア湖畔 / Lake Hylia from Gerudo Valley |
+| 539~542 | 水の神殿入り口からハイリア湖畔 / Lake Hylia from Water Temple Entrance |
+| 543~546 | ジャブジャブ様の入り口からゾーラの泉 / Zora's Fountain from Jabu Entrance |
+| 547~548 | ゾーラの里からゾーラの泉 / Zora's Fountain from Zora's Domain |
+| 549 | ゾーラの里からゾーラの泉(初回ムービーあり) / Zora's Fountain from Zora's Domain(first cutscene) |
+| 550 | ゾーラの里からゾーラの泉 / Zora's Fountain from Zora's Domain |
+| 551~554 | ゲルドの谷(ロードゾーンに出てくる) / Gerudo Valley(on loading zone) |
+| 555~558 | ゲルドの砦からゲルドの谷 / Gerudo Valley from Gerudo Fortress |
+| 559~562 | ゲルドの砦(中から外1階の1) / Gerudo Fortress(outside floor1 of 1 from inside) |
+| 563~566 | ゲルドの砦(中から外1階の2) / Gerudo Fortress(outside floor1 of 2 from inside) |
+| 567~570 | ゲルドの砦(中から外1階の3) / Gerudo Fortress(outside floor1 of 3 from inside) |
+| 571~572 | ハイラル城中庭からハイラル城の外 / Hyrule castle from courtyard |
+| 573~574 | ガノン城の中からガノン城外 / Outside Ganon castle from inside |
+| 575 | ハイラル城中庭からハイラル城の外 / Hyrule castle from courtyard |
+| 576~579 | ドドンゴの洞窟入り口からデスマウンテン登山道 | Death Mountain Trail from Dodongo's carvern |
+| 580~581 | ダルニア部屋からデスマウンテン火口 / Death Mountain Crater from Darunia's room |
+| 582 | ダルニア部屋からデスマウンテン火口(初回ムービーあり) / Death Mountain Crater from Darunia's room(first cutscene) |
+| 583 | ダルニア部屋からデスマウンテン火口 / Death Mountain Crater from Darunia's room |
+| 584~587 | 炎の神殿入り口からデスマウンテン火口 / Death Mountain Crater from Fire Temple Entrance |
+| 588~591 | ファントムガノン部屋から森の神殿 / Forest Temple from Phantom Ganon's room |
+| 592~595 | ゴーマ部屋からデクの樹サマ / Deku from Gohma's room |
+| 596~599 | ガノン城(脱出中) / Ganon's castle(escaping) |
+| 600~603 | (ハイラル、ガノン)城から城下町 / castle town from castle(Hyrule, Ganon's) |
+| 604~ | 時の神殿側から城下町 / castle town from Temple of Time side |
 | --- | --- |
 | --- | --- |
 | --- | --- |
 | --- | --- |
 | 820 | ガノンドルフを倒した後のムービー / Cutscene after beat Ganondorf |
+| --- | --- |
 | --- | --- |
 
 # 参考 / Reference
