@@ -1,7 +1,7 @@
 # OoTR
 - [Ocarina of Time Randomizer](https://ootrandomizer.com/)
 - [使用可能な技/禁止技について](https://pastebin.com/VhB7am43)
-- プリセットのStandard Weeklyをバグ制限で走るすることを想定
+- プリセットのStandard Weeklyをバグ制限で走ることを想定
 
 # ダンジョンの要件
 
