@@ -1,0 +1,100 @@
+# 概要
+
+- ビンゴでこれは覚えといたほうがいいと思ったセットアップとかをまとめる
+- 執筆時点での対象ビンゴはOoT Bingo v9.3
+- https://www.speedrunslive.com/tools/oot-bingo/
+
+# ダンジョン
+
+## デクの樹サマ
+
+- 231 with Hummer
+- 231 Skip
+  - Megaflip法
+  - 3Fのコンパス部屋から
+- GanonDoor
+  - 子供
+  - 大人
+
+## ドドンゴの洞窟
+
+- DC Eyes with Bombchu
+  - 子供
+  - 大人
+- DoomJump
+- スタルチュラの印をホバーで取る
+
+## ジャブジャブ様
+
+- [Enter Jabu w/o ISG as Adult](https://www.youtube.com/watch?v=nOJ2FSWfFIQ)
+- Equip Swapでブーメラン装備
+
+## 森の神殿
+
+- SoT Block Skip (Ledge Clip)
+- Damage Boostで小さな鍵スキップ
+- ボス部屋侵入
+- Forest Medallion CS Skip
+  - [Popular](https://www.youtube.com/watch?v=f74txDcMiUA&t=0s)
+  - [Backup](https://www.youtube.com/watch?v=HotcUb7uQ3s)
+
+## 炎の神殿
+
+- Darunia CS Skip
+- Skulltula SoT Block Skip
+- Switch Skip
+
+## 水の神殿
+
+- テクタイトダイブ or Bottle Dive
+- SoT Block Skip
+- [3Fで水位を下げた後の2Fへのショートカット](https://www.youtube.com/watch?v=dszbnOhodwU)
+- [Water Medallion CS Skip](https://www.youtube.com/watch?v=6KuYxahb5vY)
+
+## 闇の神殿
+
+- Boat Skip
+- Boss Key Skip
+- Like Like Clip
+
+## 魂の神殿
+
+- Spirit Hover
+- Silver Gauntlet Skip
+- Child Side(1F) as Adult
+- Skulltura SoT Block Skip
+- Statue Climb
+- Boss Key Skip
+- Nabooru CS Skip
+- Spirit Medallion CS Skip
+
+## 氷の洞窟
+
+- HookShot Clip
+- Blue Fire Skip (rotated blade room)
+- Blue Fire Skip(Heart Piece, Chest * 2)
+- Serenade of Water CS Skip
+
+## 井戸
+
+- Early Bombchu
+  - Vine Clip
+  - Ocarina Dive
+  - Blank A
+
+## ガノン城
+
+- 8 Bombchus Hover to Ganon's Castle
+- Early Double Defence
+- Trials Skip
+- [Beamos Hover as Child](https://www.youtube.com/watch?v=v2KBX_4xCrU)
+- 金のグローブをLow%で取得できる
+
+# オーバーワールド & 町
+
+## コキリの森
+
+- Forest Escape(橋側)
+  - WESS法
+  - 残像剣法
+- 大人でデクの樹サマに入る
