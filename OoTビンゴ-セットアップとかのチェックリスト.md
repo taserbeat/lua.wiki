@@ -20,7 +20,7 @@
 
 - DC Eyes with Bombchu
   - 子供
-  - 大人
+  - [大人](https://www.youtube.com/watch?v=kyydbY7b_Fs)
 - [DoomJump](https://youtu.be/q_A3P8QdmGE)
 - スタルチュラの印をホバーで取る
 
