@@ -63,8 +63,8 @@
 - Silver Gauntlet Skip
 - Child Side(1F) as Adult
 - Skulltura SoT Block Skip
-- Statue Climb
-- Boss Key Skip
+- [Statue Climb](https://youtu.be/m7-wdLF-QJI)
+- [Boss Key Skip](https://www.youtube.com/watch?v=C9w4WidtaXw)
 - Nabooru CS Skip
 - Spirit Medallion CS Skip
 
@@ -134,5 +134,8 @@
 ## ゲルドの谷
 
 - [Ladder Clip](https://www.youtube.com/watch?v=aJ9JyVwVgzc)
+- [Cucco Jump to Gerudo Fortress](https://www.youtube.com/watch?v=B6yGQe0_Rvo)
 
-## 
+## ゲルドの砦
+
+- Enter GTG
