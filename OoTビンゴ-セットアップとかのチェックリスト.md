@@ -33,6 +33,7 @@
 
 - SoT Block Skip (Ledge Clip)
 - Damage Boostで小さな鍵スキップ
+- [Hover Boost to Green Poe(Amy) room](https://www.youtube.com/watch?v=V1iHaOdaAbU)
 - ボス部屋侵入
 - Forest Medallion CS Skip
   - [Standard](https://www.youtube.com/watch?v=f74txDcMiUA&t=0s)
