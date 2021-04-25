@@ -35,7 +35,7 @@
 - Damage Boostで小さな鍵スキップ
 - ボス部屋侵入
 - Forest Medallion CS Skip
-  - [Popular](https://www.youtube.com/watch?v=f74txDcMiUA&t=0s)
+  - [Standard](https://www.youtube.com/watch?v=f74txDcMiUA&t=0s)
   - [Backup](https://www.youtube.com/watch?v=HotcUb7uQ3s)
 
 ## 炎の神殿
@@ -98,3 +98,41 @@
   - WESS法
   - 残像剣法
 - 大人でデクの樹サマに入る
+
+## 迷いの森
+
+- Aqua Escape
+  - 子供
+  - 大人
+- Mido Skip
+
+## 森の聖域
+
+- Maze Skip
+  - Ground jump
+  - Roll Jump
+- Minuet of Forest CS SKip
+  - [Death by Bomb](https://www.youtube.com/watch?v=Z4p-ZQX2XGA)
+  - Down A Method
+
+## ハイラル平原
+
+- WESS
+  - ゾーラ川入り口から
+  - ゾーラ川とカカリコ村の中間あたりから
+  - カカリコ前の丘から(ジャンプ切りの反動)
+  - カカリコ前の丘から(横飛びで水の入る)
+
+## ハイリア湖
+
+- House Clip
+- [Ground Clip into Zora's Domain from Lake Hylia](https://www.youtube.com/watch?v=LOgjpPd5A_Y)
+- [Bottle Dive in Lakeside Labo](https://www.youtube.com/watch?v=KKMoLf_dLtA)
+- [GS on Tree with HookShot](https://www.youtube.com/watch?v=h3qu5MFBVd4)
+- [Super Jump to Fire Arrow](https://www.youtube.com/watch?v=rR_0VqNdt3g)
+
+## ゲルドの谷
+
+- [Ladder Clip](https://www.youtube.com/watch?v=aJ9JyVwVgzc)
+
+## 
