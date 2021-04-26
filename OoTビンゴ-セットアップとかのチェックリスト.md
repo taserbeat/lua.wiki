@@ -73,7 +73,8 @@
 
 - HookShot Clip
 - Blue Fire Skip (rotated blade room)
-- Blue Fire Skip(Heart Piece, Chest * 2)
+- Blue Fire Skip(Map)
+- [Blue Fire Skip for Compass/Skulltura](https://www.youtube.com/watch?v=a7jXaIcQes4)
 - Serenade of Water CS Skip
 
 ## 井戸
